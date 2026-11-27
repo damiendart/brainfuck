@@ -1,5 +1,5 @@
 /*
- * A simple brainfuck interpreter.
+ * A simple Brainfuck interpreter.
  *
  * This file was written by Damien Dart, <damiendart@pobox.com>. This is
  * free and unencumbered software released into the public domain. For
@@ -25,8 +25,8 @@ int main(int argc, char **argv)
   FILE *brainfuck_stream = stdin;
   if (argc != 1 && strcmp(argv[1], "-") != 0) {
     if (strcmp(argv[1], "-h") == 0 || strcmp(argv[1], "--help") == 0) {
-      printf("\"%s\" is a nice brainfuck interpreter.\n\n", argv[0]);
-      printf("  - brainfuck programs have access to %d %d-bit cells.\n",
+      printf("\"%s\" is a nice Brainfuck interpreter.\n\n", argv[0]);
+      printf("  - Brainfuck programs have access to %d %d-bit cells.\n",
           NUMBER_OF_CELLS, (int)sizeof(tape->data[0]) * 8);
       puts("  - Integer overflow results in wrap-around.");
       printf("  - When accepting input, EOF is equal to %d.\n\n", EOF);
@@ -66,7 +66,7 @@ int main(int argc, char **argv)
   }
   if ((tape = brainfuck_createTape(NUMBER_OF_CELLS, malloc, free)) == NULL) {
     free(commands);
-    perror("Unable to create brainfuck memory tape");
+    perror("Unable to create memory tape");
     exit(EXIT_FAILURE);
   }
   status = brainfuck_evaluate(tape, commands, getchar, putchar);

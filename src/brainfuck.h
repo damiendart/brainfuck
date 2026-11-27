@@ -1,5 +1,5 @@
 /*
- * A simple brainfuck interpreter library.
+ * A simple Brainfuck interpreter library.
  *
  * This file was written by Damien Dart, <damiendart@pobox.com>. This is
  * free and unencumbered software released into the public domain. For
